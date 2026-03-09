@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devipriya S | Data Analyst & ML Engineer</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=DM+Sans:opsz,wght@9..40,100..1000&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-content">
+            <a href="#home" class="logo">[ DS ]</a>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-content">
+            <h1 class="hero-title glow-text">DEVIPRIYA S</h1>
+            <div class="hero-subtitle">
+                <span id="typewriter"></span><span class="cursor">|</span>
+            </div>
+            <div class="hero-ctas">
+                <a href="#projects" class="btn primary-btn">View My Work</a>
+                <a href="https://drive.google.com/file/d/1jeN7cCSqIaSx9vwOp6lCzLAefSo5-v1_/view?usp=sharing"
+                    class="btn secondary-btn" download>Download Resume</a>
+                <a href="#contact" class="btn primary-btn">Contact Me</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title glow-text">About Me</h2>
+            <div class="about-grid">
+                <div class="about-image-container">
+                    <div class="avatar-glow"></div>
+                    <div class="avatar-orbit"></div>
+                    <img src="AVATAR.png" alt="Devipriya S" class="avatar-img">
+                </div>
+                <div class="about-text">
+                    <p class="bio">Data Analyst with a strong foundation in Machine Learning and Deep Learning. Skilled
+                        in Python and SQL, passionate about turning complex datasets into actionable insights.</p>
+                    <div class="stats-container">
+                        <div class="stat-box glass-card">
+                            <span class="stat-value">8.65</span>
+                            <span class="stat-label">CGPA</span>
+                        </div>
+                        <div class="stat-box glass-card">
+                            <i class="fa-solid fa-certificate stat-icon" style="color: var(--cyan);"></i>
+                            <span class="stat-label">Oracle Certified</span>
+                        </div>
+                        <div class="stat-box glass-card">
+                            <span class="stat-value">2024</span>
+                            <span class="stat-label">Active Since</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title glow-text">Core Skills</h2>
+            <div class="skills-grid">
+                <!-- Programming -->
+                <div class="skill-category glass-card">
+                    <h3><i class="fa-solid fa-code"></i> Programming</h3>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Python</span><span>90%</span></div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>SQL</span><span>85%</span></div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Java</span><span>75%</span></div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="75%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visualization -->
+                <div class="skill-category glass-card">
+                    <h3><i class="fa-solid fa-chart-pie"></i> Visualization</h3>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Power BI</span><span>85%</span></div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Tableau</span><span>80%</span></div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Matplotlib</span><span>90%</span></div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Excel</span><span>85%</span></div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="85%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ML/DL -->
+                <div class="skill-category glass-card">
+                    <h3><i class="fa-solid fa-brain"></i> ML & DL</h3>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>CNN & VGG16</span><span>80%</span></div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Random Forest</span><span>85%</span></div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Feature Engineering</span><span>80%</span></div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="80%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Databases -->
+                <div class="skill-category glass-card">
+                    <h3><i class="fa-solid fa-database"></i> Databases</h3>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>MySQL</span><span>85%</span></div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>NoSQL</span><span>70%</span></div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title glow-text">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3 class="role">Python Programming Intern</h3>
+                        <h4 class="company">Aspire Systems India Pvt Ltd</h4>
+                        <span class="date"><i class="fa-regular fa-calendar"></i> Jan 2026 – Mar 2026</span>
+                        <ul class="timeline-details">
+                            <li>Developed Python modules to optimize data pipelines.</li>
+                            <li>Participated in Agile sprints, contributing to regular development cycles.</li>
+                            <li>Conducted testing and debugging to ensure robust application performance.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title glow-text">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <h3 class="project-title">Hand Gesture Recognition</h3>
+                        <span class="project-date">Sep–Nov 2025</span>
+                        <p class="project-desc">Real-time gesture detection with custom dataset and multi-gesture
+                            classification.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">Random Forest</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <h3 class="project-title">Diabetes Prediction via Tongue Image</h3>
+                        <span class="project-date">Aug 2024–Jan 2025</span>
+                        <p class="project-desc">Non-invasive tongue image analysis for mobile health diabetes
+                            prediction.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">CNN</span>
+                            <span class="tech-tag">VGG16</span>
+                            <span class="tech-tag">Deep Learning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+        <div class="container">
+            <h2 class="section-title glow-text">Certifications & Awards</h2>
+            <div class="cert-scroll-container">
+                <div class="cert-track">
+                    <div class="cert-card glass-card">
+                        <i class="fa-brands fa-aws cert-icon"></i>
+                        <h4>Oracle Cloud Infrastructure 2025</h4>
+                        <p>Certified Data Science Professional ⭐</p>
+                    </div>
+                    <div class="cert-card glass-card">
+                        <i class="fa-solid fa-database cert-icon"></i>
+                        <h4>SQL for Data Science</h4>
+                        <p>Simplilearn SkillUp</p>
+                    </div>
+                    <div class="cert-card glass-card">
+                        <i class="fa-solid fa-plane-up cert-icon"></i>
+                        <h4>Data Science Simulation</h4>
+                        <p>British Airways - Forage</p>
+                    </div>
+                    <div class="cert-card glass-card">
+                        <i class="fa-solid fa-award cert-icon"></i>
+                        <h4>Research Presentation</h4>
+                        <p>Math-A-Thon</p>
+                    </div>
+                    <!-- Duplicate for infinite scroll -->
+                    <div class="cert-card glass-card">
+                        <i class="fa-brands fa-aws cert-icon"></i>
+                        <h4>Oracle Cloud Infrastructure 2025</h4>
+                        <p>Certified Data Science Professional ⭐</p>
+                    </div>
+                    <div class="cert-card glass-card">
+                        <i class="fa-solid fa-database cert-icon"></i>
+                        <h4>SQL for Data Science</h4>
+                        <p>Simplilearn SkillUp</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title glow-text">Education</h2>
+            <div class="timeline education-timeline">
+                <div class="timeline-item edu-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3 class="role">M.Sc Data Science</h3>
+                        <h4 class="company">VIT</h4>
+                        <div class="edu-meta">
+                            <span class="date"><i class="fa-regular fa-calendar"></i> Expected 2026</span>
+                            <span class="score pulse-text">CGPA: 8.65</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item edu-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3 class="role">BCA</h3>
+                        <h4 class="company">MMES Women's Arts & Science College</h4>
+                        <div class="edu-meta">
+                            <span class="date"><i class="fa-regular fa-calendar"></i> 2024</span>
+                            <span class="score">CGPA: 8.35</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item edu-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3 class="role">HSC</h3>
+                        <h4 class="company">Sri RamaKrishna Matric School</h4>
+                        <div class="edu-meta">
+                            <span class="date"><i class="fa-regular fa-calendar"></i> 2019</span>
+                            <span class="score">77.83%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item edu-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3 class="role">SSLC</h3>
+                        <h4 class="company">Sri RamaKrishna Matric School</h4>
+                        <div class="edu-meta">
+                            <span class="date"><i class="fa-regular fa-calendar"></i> 2017</span>
+                            <span class="score">97%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title glow-text">Get In Touch</h2>
+            <div class="contact-wrapper glass-card">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <ul class="contact-list">
+                        <li><i class="fa-solid fa-envelope"></i> <a
+                                href="mailto:devipriyas0310@gmail.com">devipriyas0310@gmail.com</a></li>
+                        <li><i class="fa-solid fa-phone"></i> <a href="tel:+918111039630">+91-8111039630</a></li>
+                        <li><i class="fa-brands fa-linkedin"></i> <a
+                                href="https://linkedin.com/in/devipriya-s-549359298" target="_blank">linkedin</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="wave-container">
+            <svg class="wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="rgba(0, 180, 216, 0.1)" fill-opacity="1"
+                    d="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,218.7C672,235,768,245,864,229.3C960,213,1056,171,1152,165.3C1248,160,1344,192,1392,208L1440,224L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z">
+                </path>
+            </svg>
+        </div>
+        <p>Built with passion by Devipriya S &copy; 2025</p>
+    </footer>
+
+    <!-- Particles.js Lite -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles-slim@2.0.6/tsparticles.slim.bundle.min.js"></script>
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
